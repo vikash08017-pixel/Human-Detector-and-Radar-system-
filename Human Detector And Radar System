@@ -1,0 +1,34 @@
+# Human Detector / Radar System
+
+## 📌 Overview
+This project detects human presence using radar technology. It works even in low visibility conditions like darkness, fog, and obstacles.
+
+## 👨‍💻 Team Members
+- Vidyasagar Yadav
+- Vikash Verma
+- Sanjay Singh
+- Abhinandan Kushwaha
+- Akhilesh Mishra
+
+## 🧠 Abstract
+The system uses radar sensors and microcontroller processing to detect human motion and generate real-time alerts. It is more reliable than camera-based systems and works in harsh conditions.
+
+## ⚙️ Components Used
+- Radar Sensor
+- Microcontroller (Arduino)
+- Buzzer / LED
+- Power Supply
+
+## 🚀 Applications
+- Security surveillance
+- Restricted area monitoring
+- Disaster rescue operations
+
+## 📷 Project Images
+(Add images here)
+
+## 💻 Code
+(Upload your Arduino code in /code folder)
+
+## 📄 Documentation
+Presentation and report included in /docs folder
